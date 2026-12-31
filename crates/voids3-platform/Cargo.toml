@@ -6,9 +6,9 @@ license.workspace = true
 
 [dependencies]
 voids3-core.workspace = true
-dirs = "6"
+dirs = "7"
 trash = "5"
-walkdir = "2"
+walkdir = "3"
 
 [dev-dependencies]
 tempfile.workspace = true
